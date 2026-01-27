@@ -68,7 +68,7 @@ In Google Colab, run:
 
 ```bash
 pip install faker gspread pyvis pygraphviz plotly graphviz
-
+```
 
 ## 🌐 Language
 
